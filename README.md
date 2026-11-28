@@ -1,8 +1,8 @@
-# TinyCLIP: Distilling Vision-Language Models into Lightweight Students
+# TinyCLIP: Compressing Vision-Language Models
 
 A 6-week guided project on **Knowledge Distillation (KD)**: compressing large models into small, fast "student" networks. The project ends with each mentee distilling CLIP into their own TinyCLIP.
 
-**Mentors:** Vishwa · Yashasvee Taiwade
+**Mentors:** N.K Vishwaajith · Yashasvee Taiwade
 
 ---
 
