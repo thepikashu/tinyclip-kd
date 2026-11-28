@@ -1,2 +1,0 @@
-# tinyclip-kd
-Compressing CLIP
