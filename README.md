@@ -1,6 +1,6 @@
 # TinyCLIP: Compressing Vision-Language Models
 
-A 6-week guided project on **Knowledge Distillation (KD)**: compressing large models into small, fast "student" networks. The project ends with each mentee distilling CLIP into their own TinyCLIP.
+This will be a 6-week guided project on **Knowledge Distillation (KD)**: compressing large models into small, fast "student" networks. The project ends with each mentee distilling CLIP into their own TinyCLIP.
 
 **Mentors:** N.K Vishwaajith · Yashasvee Taiwade
 
@@ -8,10 +8,10 @@ A 6-week guided project on **Knowledge Distillation (KD)**: compressing large mo
 
 ## How this project works
 
-- Every week has **Reading** (concepts), **Watch** (optional videos) and an **Assignment** (code you submit).
-- Submit each assignment as a folder `weekN/` in your own fork of this repo, with a short `REPORT.md` (results table + 3–5 lines of observations).
-- Weekly check-in call with the mentors. Doubts go on the project group anytime.
-- Compute: everything is sized for **free Colab / Kaggle GPUs** (T4). Kaggle gives ~30 GPU-hrs/week, which is plenty.
+- Every week has **Reading** (research papers), **Watch** (optional videos might not be there every week) and an **Assignment** (code to submit)
+- Submit each assignment as a folder `weekN/` in your own fork of this repo, with a short `REPORT.md` which will include results table and 3–5 lines of observations
+- We will have weekly check-in call with the mentors; doubts can go on the project group anytime
+- Compute: everything is sized for **free Colab / Kaggle GPUs** (T4); Kaggle gives ~30 GPU-hrs/week, which is plenty
 
 ## Week 0: Setup (do before Week 1)
 
